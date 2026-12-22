@@ -1,0 +1,10 @@
+{
+  "name": "SDS011 PM2.5/PM10 Sensor",
+  "author": "IoT Air Quality Monitoring Project",
+  "pins": [
+    "VCC",
+    "GND",
+    "TX",
+    "RX"
+  ]
+}
